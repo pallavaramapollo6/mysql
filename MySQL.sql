@@ -1,4 +1,4 @@
-/* Database management */
+/* DATABASE MANAGEMENT */
 /* Delete and create new database example */
 DROP DATABASE IF EXISTS example;
 CREATE DATABASE example;
